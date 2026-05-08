@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nota Fácil</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/mobile.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">Calculadora de Notas</h1>
+    </header>
+    <main class="container">
+
+        <section class="blue">
+            
+        </section>
+
+        <section class="conteudo">
+            <form method="get" class="dados-aluno">
+
+            
+                    <fieldset class="Campo-flex">
+                        <legend>Notas Avaliativas</legend>
+                            
+                                <div class="Campo aol1">
+                                    <label for="Aol1">Aol 1</label>
+                                    <input type="number" class="input-Campo" id="Aol1" placeholder="nota">
+                                </div>
+
+                                <div class="Campo aol2">
+                                    <label for="Aol2">Aol 2</label>
+                                    <input type="number" class="input-Campo" id="Aol2" placeholder="nota">
+                                </div>
+
+    
+                                <div class="campo aol3">
+                                    <label for="Aol3">Aol 3</label>
+                                    <input type="number" class="input-Campo" id="Aol3" placeholder="nota">
+                                </div>
+    
+                                <div class="campo aol4">
+                                    <label for="Aol4">Aol 4</label>
+                                    <input type="number" class="input-Campo" id="Aol4" placeholder="nota">
+                                </div>
+
+                            <div class="campo Av2">
+                                <label for="Av2">Av2</label>
+                                <input type="number" id="Av2" placeholder="nota">
+                            </div>
+
+                            <input type="button" id="CalcularBtn" value="Calcular Notas">
+
+                            <div class="campo AF">
+                                <label for="AF">AF! Usado apenas se estiver em recuperação</label>
+                                <input type="number" id="AF" placeholder="nota">
+                            </div>
+
+                            <input type="button" id="FinalBtn" value="Calcular Final">
+                    </fieldset>
+            </form>
+
+            <section class="dados-resultado">
+                <h2>Resultado e análise</h2>
+
+                <img class="livro-ilustrado" src="imagens/book.png" alt="livro">
+
+                <div class="box-nota">
+                    <p class="descricao-nota" id="resultMedia"><strong>Média:</strong></p>
+                </div>
+
+                <progress class="media-progresso" id="mediaProgresso" min="0" max="10" value="0"></progress>
+
+                    <div class="box-nota">
+                        <p class="descricao-nota" id="situacao"><strong>situação</strong></p>
+                    </div>
+
+                    <div class="box-nota">
+                        <hr>
+                        <div class="texto-gabarito" id="textoGabarito">Resultado das Avaliações</div>
+                        <hr>
+                    <h3>Gabarito</h3>
+                        <ul class="lista-notas" id="listaNotas">
+                            <li>AV1: <input type="number" id="garitoAv1" disabled></li>
+                            <li>AV2: <input type="number" id="garitoAv2" disabled></li>
+                            <li>AF: <input type="number" id="garitoAF" disabled></li>
+                        </ul>
+                    </div>
+        </section>
+    </main>
+    <footer class="rodape">
+        <a href="#">Sobre o Projeto</a>
+
+        <a href="https://github.com/AlexandreRamos-dev" target="_blank">Ver Código no GitHub <img src="imagens/github.png" alt="github" id="github"></a>
+    </footer>
+    <script src="JS/notafacil.JS"></script>
+</body>
+</html>

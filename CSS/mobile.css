@@ -1,0 +1,16 @@
+@charset "UTF-8";
+
+@media (max-width: 768px) {
+    .logo {
+        font-size: 1.6rem;
+    }
+
+    .conteudo {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .rodape {
+        position: relative;
+    }
+}
